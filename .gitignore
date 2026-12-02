@@ -1,2 +1,5 @@
 # Ignore idea
 .idea
+
+# Local VS Code settings
+.vscode/settings.json
