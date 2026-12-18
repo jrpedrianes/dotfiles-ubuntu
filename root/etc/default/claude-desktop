@@ -1,0 +1,4 @@
+# Read by the claude-desktop package's maintainer scripts.
+# The repo is managed by chezmoi (etc/apt/sources.list.d/claude-desktop.sources);
+# stop the package from registering its own claude-desktop.list on top of it.
+CLAUDE_DESKTOP_ADD_REPO="false"
