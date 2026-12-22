@@ -127,7 +127,7 @@ Everything removed is recoverable from git history (commit before cleanup: `bb99
 - **GNOME:** extensions install + gsettings config
 - **APT packages:** 1password, bruno, btop, code, gnome-tweaks, gnome-shell-extension-manager, httpie, postgresql-client-16, stripe, sublime-text, wireguard + build libs
 - **Snap:** spotify, ghostty
-- **Other:** keystore-explorer, full-upgrade, sysctl intellij config, ssh config, ghostty config, claude config, mise
+- **Other:** keystore-explorer, full-upgrade, sysctl inotify config, ssh config, ghostty config, claude config, mise
 
 ### To restore something
 ```bash

@@ -32,7 +32,6 @@ prepend_path() {
 
 prepend_path "$HOME/bin"
 prepend_path "$HOME/.local/bin"
-prepend_path "$HOME/.local/share/JetBrains/Toolbox/scripts"
 export PATH
 
 # .zshrc sources this file, so do not leak the helper into interactive shells
